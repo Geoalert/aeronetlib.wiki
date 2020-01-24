@@ -9,7 +9,7 @@ The main idea behind the raster data handling is that the remote sensing data of
 
 We support single-channel GeoTiff data (and multi-channel images should be split previously into separate files).
 
-The raster data handling is located in the dataset.raster module; the image handle is represented by the [Band]() class; Bands representing different channels of the same image (with equal size and georeference) can compose a BandCollection.
+The raster data handling is located in the dataset.raster module; the image handle is represented by the `Band` class; Bands representing different channels of the same image (with equal size and georeference) can compose a BandCollection (see the [Raster data](https://github.com/aeronetlab/aeronetlib/wiki/Raster-data-handling) page for more information)
 
 ## Vector data
 We use [geojson](https://geojson.org/) as a primary vector data format.
